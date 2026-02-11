@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Donates Page</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .form-control,
+        .form-select {
+            height: 55px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+            width: 900px;
+            cursor: pointer;
+        }
+
+        .amount-btn {
+            min-width: 100px;
+            padding: 12px 0;
+            border-radius: 10px;
+            background: #f3f3f3;
+            border: none;
+            font-weight: 600;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .amount-btn.active {
+            background: #1F3D8A;
+            color: #fff;
+        }
+
+        .donate-btn4 {
+            background: #1F3D8A;
+            color: #fff;
+            padding: 14px 30px;
+            font-size: 18px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 4px 0px #00000040;
+        }
+
+        .donate-btn4:hover {
+            background: #1F3D8A;
+            color: #fff;
+        }
+
+        .note-text {
+            color: #6c757d;
+            font-size: 15px;
+            margin-top: 12px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- 4.1 NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white">
+        <div class="container">
+
+            <!-- Logo / Brand -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <span class="me-2">⚑</span>
+                HopeHands Foundation
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about-us.html">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="our_causes.html">Causes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" style="text-decoration: underline;">Donate</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <!-- Donate Button -->
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn donate-btn" href="donates.html">Donate Now</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- 4.2 DIFFERENCE TODAY -->
+    <section class="difference-today">
+        <div class="container py-5">
+            <div class="row">
+                <!-- LEFT ALIGNED COLUMN -->
+                <div class="col-lg-12">
+
+                    <!-- Header -->
+                    <h2 class="fw-bold mb-3">Make a Difference Today</h2>
+                    <p class="mb-5">
+                        Your generous donation will help us continue our mission to support communities in need.
+                        Choose an amount below or enter a custom amount to make a secure donation.
+                    </p>
+
+                    <!-- Donor Info -->
+                    <h4 class="fw-bold mb-4">Donor Information</h4>
+
+                    <input type="text" id="name" class="form-control mb-4" placeholder="Name">
+                    <input type="email" id="email" class="form-control mb-4" placeholder="Email">
+                    <input type="text" id="address" class="form-control mb-5" placeholder="Address">
+
+                    <!-- Donation Amount -->
+                    <h4 class="fw-bold mb-4">Select Donation Amount</h4>
+
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <button class="amount-btn" data-amount="500">₹500</button>
+                        <button class="amount-btn" data-amount="1000">₹1000</button>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <button class="amount-btn" data-amount="2000">₹2000</button>
+                        <button class="amount-btn" data-amount="custom">Custom</button>
+                    </div>
+
+                    <!-- Locked Dropdown -->
+                    <select class="form-select mb-4">
+                        <option>-- Select a Cause --</option>
+                        <option>Healthcare for children</option>
+                        <option disabled>Education for All</option>
+                        <option disabled>Poverty Relief</option>
+                        <option disabled>Environmental regrowth</option>
+                    </select>
+
+                    <!-- Button aligned to right like image -->
+                    <div class="d-flex justify-content-end">
+                        <a href="stitch.html"><button class="btn donate-btn4">Donate Securely</button></a>
+                    </div>
+
+                    <p class="note-text text-end">
+                        Your donation is safe with us. We use secure payment processing.
+                    </p>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4.3 FOOTER -->
+    <footer class="py-4">
+        <div class="container text-center">
+
+            <!-- Top Links -->
+            <div class="row mb-3">
+                <div class="col-md-2 col-6 mb-2">
+                    <a href="#">About Us</a>
+                </div>
+                <div class="col-md-3 col-6 mb-2">
+                    <a href="#">Our Programs</a>
+                </div>
+                <div class="col-md-2 col-6 mb-2">
+                    <a href="#">Volunteer</a>
+                </div>
+                <div class="col-md-2 col-6 mb-2">
+                    <a href="#">Donate</a>
+                </div>
+                <div class="col-md-3 col-12">
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+
+            <!-- Social Icons -->
+            <div class="social-icons mb-3">
+                <i class="bi bi-facebook"></i>
+                <i class="bi bi-twitter"></i>
+                <i class="bi bi-instagram"></i>
+                <i class="bi bi-linkedin"></i>
+            </div>
+
+            <!-- Copyright -->
+            <div>
+                © 2024 HopeHands Foundation. All rights reserved.
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    // Auto-fill inputs
+    document.getElementById("name").addEventListener("focus", function () {
+        if (this.value === "") this.value = "ABISHEK";
+    });
+
+    document.getElementById("email").addEventListener("focus", function () {
+        if (this.value === "") this.value = "abishek123@gmail.com";
+    });
+
+    document.getElementById("address").addEventListener("focus", function () {
+        if (this.value === "") this.value = "102,4th corner ,main road,kilambakkam,chennai-600009";
+    });
+
+    // Single active amount button
+    const amountButtons = document.querySelectorAll(".amount-btn");
+    amountButtons.forEach(btn => {
+        btn.addEventListener("click", () => {
+            amountButtons.forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+        });
+    });
+</script>
+
+
+
+</body>
+
+</html>
